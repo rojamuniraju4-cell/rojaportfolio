@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roja M | Aspiring Software Engineer</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f7f8fc;color:#171923;line-height:1.6
+}
+nav{
+    position:sticky;top:0;z-index:10;
+    display:flex;justify-content:space-between;align-items:center;
+    padding:18px 8%;background:rgba(255,255,255,.95);
+    border-bottom:1px solid #e8e8ee
+}
+.logo{font-size:23px;font-weight:800;color:#5b4bdb}
+nav a{text-decoration:none;color:#444;margin-left:25px;font-size:14px}
+nav a:hover{color:#5b4bdb}
+
+.hero{
+    min-height:92vh;display:flex;align-items:center;
+    padding:70px 8%;background:linear-gradient(135deg,#fafaff,#eeecff)
+}
+.hero-wrap{max-width:900px}
+.badge{
+    display:inline-block;padding:8px 14px;border-radius:30px;
+    background:#e8e5ff;color:#5142c9;font-size:13px;font-weight:700;
+    margin-bottom:22px
+}
+h1{font-size:64px;line-height:1.05;margin-bottom:15px}
+h1 span{color:#5b4bdb}
+.hero h2{font-size:25px;font-weight:500;color:#555;margin-bottom:20px}
+.hero p{max-width:650px;color:#666;font-size:17px}
+.buttons{margin-top:30px}
+.btn{
+    display:inline-block;text-decoration:none;padding:13px 23px;
+    border-radius:9px;margin-right:10px;font-weight:700
+}
+.primary{background:#5b4bdb;color:#fff}
+.secondary{border:1px solid #5b4bdb;color:#5b4bdb;background:#fff}
+
+section{padding:85px 8%}
+.title{text-align:center;margin-bottom:45px}
+.title h2{font-size:34px;margin-bottom:7px}
+.title p{color:#777}
+
+.about{
+    max-width:850px;margin:auto;text-align:center;color:#60616b;font-size:17px
+}
+.cards{
+    max-width:1050px;margin:auto;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px
+}
+.card{
+    background:#fff;border:1px solid #e7e7ed;border-radius:17px;
+    padding:28px;transition:.25s
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 15px 35px #00000012}
+.card h3{color:#5142c9;margin-bottom:10px}
+.card p{color:#686974}
+.tag{
+    display:inline-block;background:#efedff;color:#5142c9;
+    border-radius:20px;padding:5px 10px;font-size:12px;margin:14px 4px 0 0
+}
+
+.skills{
+    max-width:850px;margin:auto;display:flex;flex-wrap:wrap;
+    justify-content:center;gap:13px
+}
+.skill{
+    background:#fff;border:1px solid #e3e3ea;padding:11px 18px;
+    border-radius:30px;font-weight:600;color:#444
+}
+.skill:hover{border-color:#5b4bdb;color:#5b4bdb}
+
+.timeline{
+    max-width:850px;margin:auto;border-left:3px solid #ddd8ff;padding-left:30px
+}
+.timeline .item{margin-bottom:30px;position:relative}
+.timeline .item:before{
+    content:"";position:absolute;left:-41px;top:7px;width:14px;height:14px;
+    border-radius:50%;background:#5b4bdb
+}
+.timeline h3{margin-bottom:5px}
+.timeline p{color:#666}
+
+.contact{text-align:center;background:#171827;color:#fff}
+.contact .title p{color:#aaa}
+.contact-box{max-width:650px;margin:auto}
+.contact-links{margin-top:25px}
+.contact-links a{
+    display:inline-block;text-decoration:none;color:#fff;
+    border:1px solid #777;padding:10px 20px;border-radius:8px;margin:5px
+}
+.contact-links a:hover{background:#5b4bdb;border-color:#5b4bdb}
+footer{text-align:center;background:#11121c;color:#888;padding:20px;font-size:13px}
+
+@media(max-width:700px){
+    nav{padding:15px 5%}
+    nav div:last-child{display:none}
+    h1{font-size:43px}
+    .hero h2{font-size:20px}
+    section{padding:65px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Roja M</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-wrap">
+        <div class="badge">3rd Semester • AI & DS</div>
+        <h1>Hi, I'm <span>Roja.</span></h1>
+        <h2>Aspiring Software Engineer</h2>
+        <p>
+            I’m an Artificial Intelligence & Data Science student who enjoys
+            learning technology, building projects and developing creative
+            skills. I’m working towards becoming a software engineer.
+        </p>
+        <div class="buttons">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn secondary" href="#contact">Let's Connect</a>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="title">
+        <h2>About Me</h2>
+        <p>My journey and what I'm learning</p>
+    </div>
+    <div class="about">
+        <p>
+            I am Roja M, a 3rd semester Artificial Intelligence & Data Science
+            student. I am interested in software development, AI, data and
+            practical technology projects. Along with technical learning,
+            I also enjoy editing and creative work.
+        </p>
+        <br>
+        <p>
+            My goal is to continuously improve my skills, gain real project
+            experience and grow into a confident software engineer.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="title">
+        <h2>Skills</h2>
+        <p>Things I am learning and working with</p>
+    </div>
+
+    <div class="skills">
+        <div class="skill">C</div>
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+        <div class="skill">HTML</div>
+        <div class="skill">Git & GitHub</div>
+        <div class="skill">AI & Data Science</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Communication</div>
+        <div class="skill">Video Editing</div>
+        <div class="skill">Creative Editing</div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="title">
+        <h2>Projects</h2>
+        <p>Academic and practical projects</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>AI-Powered Cryptocurrency Market Intelligence</h3>
+            <p>
+                An AI and data-focused project designed to study cryptocurrency
+                market trends and provide risk-related insights.
+            </p>
+            <span class="tag">AI</span>
+            <span class="tag">Data Science</span>
+        </div>
+
+        <div class="card">
+            <h3>Integrated 3D Ocean Visualization</h3>
+            <p>
+                A disaster-management project focused on presenting ocean
+                numerical model outputs and observation data through
+                interactive 3D visualization.
+            </p>
+            <span class="tag">3D</span>
+            <span class="tag">Data Visualization</span>
+        </div>
+
+        <div class="card">
+            <h3>IBM Project</h3>
+            <p>
+                IBM-related academic project work connected with my learning
+                in Artificial Intelligence and Data Science.
+            </p>
+            <span class="tag">IBM</span>
+            <span class="tag">AI & DS</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="experience">
+    <div class="title">
+        <h2>Learning Journey</h2>
+        <p>Where I am currently growing</p>
+    </div>
+
+    <div class="timeline">
+        <div class="item">
+            <h3>3rd Semester — AI & DS</h3>
+            <p>
+                Building fundamentals in programming, data science,
+                AI and software development.
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>IBM Project Work</h3>
+            <p>
+                Exploring project-based learning and applying technical
+                concepts to practical work.
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>GitHub & Portfolio</h3>
+            <p>
+                Learning how to manage projects with GitHub and present
+                my work through a personal developer portfolio.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="title">
+        <h2>Let's Connect</h2>
+        <p>Open to learning, collaboration and new opportunities.</p>
+    </div>
+
+    <div class="contact-box">
+        <p>
+            You can connect with me through my professional profiles.
+        </p>
+
+        <div class="contact-links">
+            <a href="https://github.com/" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            <a href="mailto:your-email@example.com">Email</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Roja M • Aspiring Software Engineer
+</footer>
+
+</body>
+</html>
